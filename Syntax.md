@@ -8,7 +8,7 @@
 
 ### Push & pop
 Assume this character '&' is a stack pointer.
-```
+```asm
 & < [register] // push register to stack
 & > [register] // pop register to stack
 & < regs       // pusha
@@ -17,6 +17,6 @@ Assume this character '&' is a stack pointer.
 
 ### Loop
 This is same as ```time``` keyword in NASM
-```
+```asm
 loop [number] => value
 ```
