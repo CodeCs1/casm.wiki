@@ -7,12 +7,12 @@
 * Note: move instruction can't be used when using stack.
 
 ### Push & pop
-Assume this character '&' is a stack pointer.
+Assume this character '@' is a stack pointer.
 ```asm
-& < [register] // push register to stack
-& > [register] // pop register to stack
-& < regs       // pusha
-& > regs       // popa
+@ < [register] // push register to stack
+@ > [register] // pop register to stack
+@ < regs       // pusha
+@ > regs       // popa
 ```
 
 ### Loop
